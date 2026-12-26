@@ -6,6 +6,11 @@
 
 <table>
   <tr>
+    <td align="center"><a href="https://github.com/Altas-x/WATCH6-WristBell"><img src="https://raw.githubusercontent.com/Altas-x/WATCH6-WristBell/main/AppScope/resources/base/media/app_icon.png" width="52" height="52" alt="腕铃"></a></td>
+    <td><strong><a href="https://github.com/Altas-x/WATCH6-WristBell">腕铃</a></strong><br>轻摇手腕就能响铃。隔空划一划，在铜铃、风铃、水琴等 7 种音色之间切换。</td>
+    <td align="center"><a href="https://github.com/Altas-x/WATCH6-WristBell#readme">构建说明</a></td>
+  </tr>
+  <tr>
     <td align="center"><a href="https://github.com/Altas-x/WATCH6-XiuXian"><img src="https://raw.githubusercontent.com/Altas-x/WATCH6-XiuXian/main/AppScope/resources/base/media/app_icon.svg" width="52" height="52" alt="腕上修仙"></a></td>
     <td><strong><a href="https://github.com/Altas-x/WATCH6-XiuXian">腕上修仙</a></strong><br>走一步攒一点修为，轻抖手腕就能出剑。转动表冠，还能在剑谱里试剑。</td>
     <td align="center"><a href="https://github.com/Altas-x/WATCH6-XiuXian/releases/latest">发布页</a></td>
@@ -27,10 +32,9 @@
   </tr>
 </table>
 
-这四款应用的发布页都提供未签名的 HAP 包。安装到手表前，请先为自己的设备配置调试签名。
+腕铃可按仓库说明从源码构建。其余四款应用的发布页提供未签名的 HAP 包，安装到手表前需配置调试签名。
 
 ## 其他项目
 
-- **[源道](https://github.com/Altas-x/YuanDao)** · 在鸿蒙设备上查看星盘和月相、记录心情。数据保存在本机，首次构建需自行导入资源。
 - **[ClashCodex](https://github.com/Altas-x/ClashCodex)** · Windows 启动器。先检测 Clash Verge Rev 代理端口和 Codex 的 WebSocket 连接，再启动 ChatGPT 桌面版。
 - **[智面](https://github.com/Altas-x/AI-Work)** · 用 Spring Boot 和 Vue 3 搭建的模拟面试平台，按岗位出题，逐题给出反馈并生成面试报告。
