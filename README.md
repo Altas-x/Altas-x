@@ -4,6 +4,8 @@
 
 ## 华为 WATCH 6
 
+[腕上燕云](https://github.com/Altas-x/WATCH6-WristYanyun) · WATCH 6 非官方个人项目（源码）
+
 <table>
   <tr>
     <td align="center"><a href="https://github.com/Altas-x/WATCH6-WristBell"><img src="https://raw.githubusercontent.com/Altas-x/WATCH6-WristBell/main/AppScope/resources/base/media/app_icon.png" width="52" height="52" alt="腕铃"></a></td>
